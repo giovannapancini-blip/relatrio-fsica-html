@@ -136,10 +136,10 @@
 
   <!-- Menu de Navegação -->
   <header>
-    <h1>Pêndulo Simples </h1>
+    <h1>Masssa Mola</h1>
     <nav>
       <ul>
-        <li><button class="nav-btn active" onclick="showSection('introducao')">Introdução</button></li>
+        <li><button class="nav-btn active" onclick="showSection('introducao')">Introduçao e Hipóteses</button></li>
         <li><button class="nav-btn" onclick="showSection('fundamentos')">Teórica e máteriais</button></li>
         <li><button class="nav-btn" onclick="showSection('Medidas')">Experiencia e Observações</button></li>
         <li><button class="nav-btn" onclick="showSection('Procedimento e Dados')">Procedimento e Dados</button></li>
@@ -153,309 +153,36 @@
 
     <!-- Seção 1: Introdução -->
     <section id="introducao" class="section active">
-      <h2>Introdução e Principais Achados</h2>
-      <p>O pêndulo simples consiste em uma massa pontual suspensa por um fio inextensível, de massa desprezível, que
-        oscila em um plano vertical sob a ação da gravidade.
-        Apesar de ser um sistema aparentemente simples, seu estudo revela princípios fundamentais da Mecânica Clássica.
-      </p>
-      <p>O período (T) é o tempo necessário para realizar uma oscilação completa — ir e voltar à posição inicial.
-        Espera-se que esse tempo dependa de fatores como o comprimento do fio,
-        a massa do corpo suspenso e a amplitude do movimento, mas nem todos esses fatores influenciam o período de forma
-        significativa.</p>
-      <p>Este projeto investiga, de forma sistemática, quais variáveis determinam o período de um pêndulo simples,
-        aplicando conceitos de Movimento Harmônico Simples (MHS),
-        medidas de tempo, construção de gráficos e análise quantitativa, com base nas Leis de Newton.</p>
-    <p>Desenvolvido por:  <b>ANA YUMI MATSUSATO PEREIRA; ANELISA DE OLIVEIRA SANTOS; ENZO SÉRGIO GODOY HERNANDES; GIOVANNA FIGUEIREDO ZACARIAS PANCINI; NICOLLAS EDUARDO APOLÔNIO SANTOS.</b> </p>
+      <h2><b>Introdução</b></h2>
+      <p>Este trabalho investiga o comportamento de um <b>sistema massa-mola vertical</b> com o objetivo de entender
+        como o período de oscilação (T) — o tempo necessário para completar
+        um ciclo de vai e vem — varia em função da <b> massa suspensa</b> (m), da <b>constante elástica</b> (k) e da
+        <b>amplitude inicial de soltura</b>
+        (A0). </p>
+
+      <p>Desenvolvido por: <b>ANA YUMI MATSUSATO PEREIRA; ENZO SÉRGIO GODOY HERNANDES; GIOVANNA FIGUEIREDO ZACARIAS
+          PANCINI; NICOLLAS EDUARDO APOLÔNIO SANTOS.</b> </p>
     </section>
 
     <!-- Seção 2: fundamentos -->
     <section id="fundamentos" class="section">
-      <h2>Fundamentação Teórica</h2>
-      <p>Para pequenas amplitudes (ângulo inicial menor que ~10°), o movimento do pêndulo simples
-        é aproximado a um Movimento Harmônico Simples, e o período é dado por:</p>
-      <p><b>T = 2π√(L/g)</b></p>
-      <br>
-      <p>Onde:</p>
-      <p> <b>- T</b> = período (s)</p>
-      <p><b>​- L</b> = comprimento do fio (m)</p>
-      <p><b>​- g</b> = gravidade (~9,81 m/s²)</p>
-      <br>
-      <p><b>Previsões teóricas:</b></p>
-      <p><b>- Comprimento (L):</b> Quanto maior o fio, maior o período → o pêndulo oscila mais devagar.</p>
-      <p><b>- Massa (m):</b> Não aparece na fórmula → não influencia o período.</p>
-      <p><b>​-Amplitude (θ):</b> Para ângulos pequenos, também não influencia.</p>
-      <br>
-      <p> <b>Gráfico esperado</b></p>
-      <p>O gráfico deve ser uma reta passando pela origem. Isso permite calcular a aceleração da gravidade
-        experimentalmente.</p>
-      <br>
-      <h2>Arranjo Experimental e Materiais</h2>
-      <p>O pêndulo é fixado em um suporte rígido, com a massa suspensa a diferentes comprimentos. Desloca-se a massa de
-        um
-        ângulo pequeno e solta-se do repouso. Mede-se o tempo de 10 oscilações consecutivas e divide-se por 10 para
-        obter o
-        período médio, reduzindo a incerteza de contagem.</p>
-      <p><b>Lista de Materiais Utilizados</b></p>
-      <p><b>Esferas de tamanhos diferentes:</b> 30,78 g, 50,79 g, 79,33 g, 86,78 g.</p>
-      <p><b>Fio:</b> 0,2 m; 0,4 m; 0,6 m; 0,8 m; 1,0 m; 1,2 m.</p>
-      <p><b>Ponto fixo de suporte:</b>gancho com ventosa</p>
-      <p><b>Suporte:</b>Régua, Transferidor e Cronômetro Digital.</p>
-      <img src="https://i.ibb.co/8gJQxDTn/pendulo.jpg" alt="Image do experimento" width="300px" height="400px"> 
-      <p>Foto do experimento</p>
 
     </section>
 
-    <!-- Seção 3: Tabelas -->
+    <!-- Seção 3: Medidas -->
     <section id="Medidas" class="section">
-      <h2>Medidas de Segurança e Controle do Experimento</h2>
-      <p><b>Preparação:</b></p>
-      <p><b>1.</b> Fixar o suporte rígido em bancada estável.</p>
-      <p><b>2.</b>Medir o comprimento do fio do ponto de suspensão até o centro de massa da esfera.</p>
-      <p><b>3.</b>Definir comprimentos: 0,20 m; 0,40 m; 0,60 m; 0,80 m; 1,00 m; 1,20 m.</p>
-      <p><b>4.</b>Usar amplitude inicial fixa em 5° para todos os testes de comprimento e massa.</p>
-      <br>
-      <p><b>Coleta de Dados</b></p>
-      <p><b>Parte 1</b>– Influência da massa:</p>
-      <p>- Para cada massa, soltar com o mesmo comprimento e amplitude, a partir do repouso.</p>
-      <p>- Fazer 2 oscilações completas (para deixar com menos variação).</p>
-      <p>- Cronometrar 10 repetições para cada massa</p>
-      <br>
-      <p><b>Parte 2</b> Influência do comprimento:</p>
-      <p>- Para cada L, soltar a mesma massa e amplitude, a partir do repouso.</p>
-      <p>- Fazer 2 oscilações completas (para deixar com menos variação).</p>
-      <p>- Cronometrar 10 repetições para cada comprimento.</p>
-      <br>
-      <p><b>Parte 3</b>Influência da amplitude:</p>
-      <p>- Para cada amplitude, soltar com o mesmo comprimento e massa, a partir do repouso.</p>
-      <p>- Fazer 2 oscilações completas (para deixar com menos variação).</p>
-      <p>- Cronometrar 10 repetições para cada amplitude.</p>
-      <br>
-      <p><b>Precauções:</b></p>
-      <p>- Evitar movimento elíptico — a oscilação deve ser apenas em um plano.</p>
-      <p>- Não alterar o fio durante a mesma série de medições.</p>
-      <p>- Iniciar a contagem após a segunda oscilação para reduzir erro de reação.</p>
-      <p>- Manter o fio esticado sem tensão excessiva.</p>
-      <br>
-
 
     </section>
 
     <!-- Seção 4: Procedimento e Dados -->
     <section id="Procedimento e Dados" class="section">
-      <h2>Procedimento Experimental e Observações Qualitativas</h2>
-      <p>O protocolo consistiu em realizar medidas em três condições: comprimento, massa e ângulo. Nos ensaios
-        preliminares, desvios na trajetória foram corrigidos com marcações guia no suporte, garantindo que o pêndulo
-        oscilasse apenas no plano vertical. Para medir o tempo de cada medição utilizamos o cronômetro digital.
-      </p>
-      <ul>
-        <p><b>Observações Qualitativas</b></p>
-        <li><b>Observações visuais: </b>Quanto maior o comprimento do fio, mais lentas e suaves se mostraram as
-          oscilações. Ao aumentar a amplitude inicial, percebeu-se que o movimento se tornava menos regular, com leve
-          desvio lateral. Para ângulos pequenos, o movimento manteve-se harmônico e estável.</li>
-        Quanto maior o comprimento do fio, mais lentas e suaves se mostraram as oscilações. Ao aumentar a amplitude
-        inicial, percebeu-se que o movimento se tornava menos regular, com leve desvio lateral. Para ângulos pequenos, o
-        movimento manteve-se harmônico e estável.</p>
-        <li><b>​Seleção do material</b></li>
-        <p> Foram selecionados fios rígidos e inextensíveis, de massa desprezível, e esferas metálicas compactas para
-          minimizar a resistência do ar e garantir o comportamento de pêndulo simples</p>
-      </ul>
-      <br>
-      <h2>Dados Obtidos (números e gráficos) e Análise Cinemática </h2>
-      <p>Os dados experimentais coletados e processados a partir das médias de 10 repetições para cada ponto e os
-        valores eles são aproximados e estão consolidados na tabela abaixo: </p>
-<table>
-  <thead>
-    <tr>
-      <th>Massa (g)</th>
-      <th>Medida 1 (s)</th>
-      <th>Medida 2 (s)</th>
-      <th>Medida 3 (s)</th>
-      <th>Medida 4 (s)</th>
-      <th>Medida 5 (s)</th>
-      <th>Média (s)</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>30,78</td>
-      <td>14,02</td>
-      <td>14,24</td>
-      <td>14,07</td>
-      <td>14,04</td>
-      <td>14,17</td>
-      <td>14,11</td>
-    </tr>
-    <tr>
-      <td>50,79</td>
-      <td>14,04</td>
-      <td>14,04</td>
-      <td>13,91</td>
-      <td>13,91</td>
-      <td>14,24</td>
-      <td>14,03</td>
-    </tr>
-    <tr>
-      <td>79,33</td>
-      <td>14,11</td>
-      <td>14,26</td>
-      <td>14,23</td>
-      <td>14,23</td>
-      <td>14,06</td>
-      <td>14,18</td>
-    </tr>
-    <tr>
-      <td>85,78</td>
-      <td>14,25</td>
-      <td>13,99</td>
-      <td>14,17</td>
-      <td>14,10</td>
-      <td>14,11</td>
-      <td>14,12</td>
-    </tr>
-  </tbody>
-  </table>
-<br>
- 
 
+    </section>
 
-
-  <style>
-    table {
-      border-collapse: collapse;
-      font-family: Arial, sans-serif;
-      text-align: center;
-    }
-    th, td {
-      border: 1px solid #ddd;
-      padding: 6px 12px;
-    }
-    th {
-      background-color: #e66100;
-      color: white;
-    }
-  </style>
-</head>
-<body>
-
-<table>
-  <thead>
-    <tr>
-      <th>Comprimento (m)</th>
-      <th>Média (s)</th>
-      <th>Período</th>
-      <th>Período²</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr><td>0,20</td><td>8,26</td><td>0,826</td><td>0,682276</td></tr>
-    <tr><td>0,30</td><td>11,63</td><td>1,163</td><td>1,352569</td></tr>
-    <tr><td>0,40</td><td>14,17</td><td>1,417</td><td>2,007889</td></tr>
-    <tr><td>0,50</td><td>16,21</td><td>1,621</td><td>2,627641</td></tr>
-    <tr><td>0,60</td><td>18,7</td><td>1,87</td><td>3,4969</td></tr>
-    <tr><td>0,70</td><td>19,97</td><td>1,997</td><td>3,988009</td></tr>
-  </tbody>
-</table>
-
-</body>
-
-
-
-
-<style>
-    table {
-      border-collapse: collapse;
-      font-family: Arial, sans-serif;
-      text-align: center;
-    }
-    th, td {
-      border: 1px solid #ddd;
-      padding: 6px 12px;
-    }
-    th {
-      background-color: #6c28a3;
-      color: white;
-    }
-  </style>
-</head>
-<body>
-
-<table>
-  <thead>
-    <tr>
-      <th>Ângulo</th>
-      <th>Rad</th>
-      <th>Media</th>
-      <th>Periodo</th>
-      <th>Razao esp</th>
-      <th>modelo teo.</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr><td>5</td><td>0,0873</td><td>14,03</td><td>1,403</td><td>1</td><td>1,0005</td></tr>
-    <tr><td>10</td><td>0,1745</td><td>14,13</td><td>1,413</td><td>1,0071</td><td>1,0019</td></tr>
-    <tr><td>20</td><td>0,3491</td><td>14,03</td><td>1,403</td><td>1</td><td>1,0076</td></tr>
-    <tr><td>30</td><td>0,5236</td><td>14,04</td><td>1,404</td><td>1,0007</td><td>1,00171</td></tr>
-    <tr><td>45</td><td>0,7854</td><td>14,09</td><td>1,409</td><td>1,0043</td><td>1,0386</td></tr>
-    <tr><td>60</td><td>1,0472</td><td>14,1</td><td>1,41</td><td>1,005</td><td>1,0685</td></tr>
-  </tbody>
-</table>
-
-</body>
-
-
-
-<img src="https://i.ibb.co/MyK8hvD7/Captura-de-tela-2026-10-15-145325.png" alt="Gráfico T X L"  width="800px" height="600px">
-<br>
-
-<img src="https://i.ibb.co/Z6hYvJfM/Captura-de-tela-2026-10-15-145937.png" alt="Gráfico T²"    width="800px" height="600px"  >
-<br>
-
-<img src="https://i.ibb.co/jP5MYQvn/Captura-de-tela-2026-10-15-151710.png" alt="Gráfico de Ângulo"  width="800px" height="600px">
-<br>
-
- <br>
-
-<h2> Dados da Gravidade </h2>
-
-<img src="https://i.ibb.co/LhQmDm8g/Captura-de-tela-2026-10-15-162122.png" alt="Formula">
-
-<br>
-
-<img src="https://i.ibb.co/ksTBSdsn/Captura-de-tela-2026-10-15-163401.png" alt="Conta" width="300px" height="600px">
-
-</section>
-
-    <!-- Seção 5: Resultados -->
+    <!-- Seção 5: conclusao -->
     <section id="Conclusão" class="section">
-      <h2>Análise de Incertezas e Margem de Erro Experimental </h2>
-      <p>Existem circunstâncias que acabam alterando e trazendo incerteza para os dados entre eles são:</p>
-      <p><b>Tempo de Reação Humana:</b>Ao apertar o botão do cronômetro, ocorre um pequeno atraso do operador (cerca de
-        0,1s a 0,2s).</p>
-      <p><b>Medição do comprimento:</b>Ao apertar o botão do cronômetro, ocorre um pequeno atraso do operador (cerca de
-        0,1s a 0,2s).</p>
-      <br>
-      <h2> Conclusão e Avaliação do Projeto
-      </h2>
-      <p>O experimento sobre o período de oscilação de um pêndulo simples permitiu verificar experimentalmente a relação
-        entre o comprimento do fio, o tempo de oscilação e a massa do pêndulo, em concordância com a teoria do Movimento
-        Harmônico Simples. Os resultados confirmaram que o período aumenta proporcionalmente à raiz quadrada do
-        comprimento, sendo praticamente independente da massa do corpo e da amplitude para ângulos pequenos.
-      </p>
-      <br>
-      <p>Utilizou-se cronômetro digital para a aquisição dos dados, o que garante precisão nas leituras; mesmo assim, o
-        tempo de reação humano ao acionar e parar o aparelho introduziu uma incerteza. Os valores medidos aproximaram-se
-        dos calculados pela fórmula teórica:
-      </p>
-      <br>
-      <p><b>T = 2π√(L/g)</b></p>
-      <br>
-      <p>As pequenas diferenças observadas foram atribuídas à resistência do ar, leve flexibilidade do fio, desvios na
-        trajetória e ao tempo de resposta do operador. Dessa forma, o objetivo do trabalho foi plenamente atingido:
-        comprovou-se na prática o comportamento do pêndulo simples.
-      </p>
 
-
-
+    </section>
 
   </main>
 
